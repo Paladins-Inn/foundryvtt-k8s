@@ -42,16 +42,16 @@ spec:
               containerPort: {{ .Values.service.port }}
               protocol: TCP
           env:
-            - name: FOUNDRY_ADMIN_KEY
-              valueFrom:
-                secretKeyRef:
-                  name: {{ include "foundry-vtt.fullname" . }}-config
-                  key: adminPassword
-            - name: FOUNDRY_LICENSE_KEY
-              valueFrom:
-                secretKeyRef:
-                  name: {{ include "foundry-vtt.fullname" . }}-config
-                  key: license_key
+          - name: FOUNDRY_ADMIN_KEY
+            valueFrom:
+              secretKeyRef:
+                name: {{ include "foundry-vtt.fullname" . }}-config
+                key: adminPassword
+          - name: FOUNDRY_LICENSE_KEY
+            valueFrom:
+              secretKeyRef:
+                name: {{ include "foundry-vtt.fullname" . }}-config
+                key: license_key
           {{ with .Values.env }}
             {{- toYaml . | nindent 10 }}
           {{- end }}

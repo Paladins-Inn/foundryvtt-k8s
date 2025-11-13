@@ -22,15 +22,6 @@ externalSecrets:
     kind: ClusterSecretStore
     name: "changeme"
     
-    
-  server: "http://vault.vault.svc.cluster.local:8200"
-  path: "changeme"
-  key: "changeme"
-  version: "v2"
-  secretRef:
-    credential: "changeme"
-    name: "changeme"
-
 env:
   - name: "FOUNDRY_WORLD"
     value: *world
