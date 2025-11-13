@@ -5,6 +5,8 @@ description: |-
   
   CHANGELOG
   =========
+  2.2.2 Generic ESO
+        * Added support for generic External Secret Operator stores.
   2.2.1 Renaming resources
         * Renaming resources - there are always left-overs you forgot to change (deploment secrets)
   2.2.0 External stores
@@ -24,4 +26,4 @@ maintainers:
     email: rlichti@kaiserpfalz-edv.de
     url: https://www.lichti.de
 type: application
-version: 2.2.1
+version: 2.2.2

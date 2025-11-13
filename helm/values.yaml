@@ -12,6 +12,15 @@ hashiCorpVault:
   externalStore: {}
     # kind: ""
     # name: ""
+
+
+externalSecrets:
+  enabled: false
+  adminPassword: "changeme"
+  licenseKey: "changeme"
+  externalStore:
+    kind: ClusterSecretStore
+    name: "changeme"
     
     
   server: "http://vault.vault.svc.cluster.local:8200"
