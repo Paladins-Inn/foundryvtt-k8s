@@ -34,6 +34,10 @@ storage:
   accessMode: ReadWriteOnce
   storageClass: ""
   size: 20Gi
+containers:
+  enabled: true
+  mountPath: "/data/container_cache"
+  pvcName: ""
 
 image:
   repository: felddy/foundryvtt

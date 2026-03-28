@@ -76,6 +76,11 @@ spec:
             - name: data
               mountPath: {{ .Values.storage.mountPath | default "/data" }}
               readOnly: false
+          {{- if .Values.containers.enabled }}
+            - name: containerCache
+              mountPath: /data/container_cache
+              readOnly: true
+          {{- end }}
             - name: secrets
               mountPath: /etc/secrets
               readOnly: true
@@ -100,6 +105,11 @@ spec:
             claimName: {{ include "foundry-vtt.fullname" . }}-data
           {{- end }}
             readOnly: false
+        {{- if .Values.containers.enabled }}
+        - name: containerCache
+          persistentVolumeClaim:
+            claimName: {{ .Values.containers.pvcName }}
+        {{- end }}
         - name: secrets
           secret:
             secretName: {{ include "foundry-vtt.fullname" . }}-config

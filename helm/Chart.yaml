@@ -1,10 +1,14 @@
 apiVersion: v2
 name: foundry-vtt
+type: application
+version: 2.3.0
 description: |-
   A chart for deploying Foundry Virtual Tabletop (VTT) on k8s.
   
   CHANGELOG
   =========
+  2.3.0 More Storage
+        * Added additional mounts for the container_cache storage
   2.2.3 Generic ESO
         * Added support for generic External Secret Operator stores.
   2.2.1 Renaming resources
@@ -25,5 +29,3 @@ maintainers:
   - name: klenkes74
     email: rlichti@kaiserpfalz-edv.de
     url: https://www.lichti.de
-type: application
-version: 2.2.3
