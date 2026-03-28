@@ -77,7 +77,7 @@ spec:
               mountPath: {{ .Values.storage.mountPath | default "/data" }}
               readOnly: false
           {{- if .Values.containers.enabled }}
-            - name: containerCache
+            - name: container-cache
               mountPath: /data/container_cache
               readOnly: true
           {{- end }}
@@ -106,7 +106,7 @@ spec:
           {{- end }}
             readOnly: false
         {{- if .Values.containers.enabled }}
-        - name: containerCache
+        - name: container-cache
           persistentVolumeClaim:
             claimName: {{ .Values.containers.pvcName }}
         {{- end }}
