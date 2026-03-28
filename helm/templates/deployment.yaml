@@ -79,7 +79,7 @@ spec:
           {{- if .Values.containers.enabled }}
             - name: container-cache
               mountPath: /data/container_cache
-              readOnly: true
+              readOnly: false
           {{- end }}
             - name: secrets
               mountPath: /etc/secrets

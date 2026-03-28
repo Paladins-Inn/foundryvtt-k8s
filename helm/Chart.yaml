@@ -7,6 +7,8 @@ description: |-
   
   CHANGELOG
   =========
+  2.3.2 Fixing r/o filesystem for container_cache
+        * The container cache needs to be moutned r/w
   2.3.1 Fixing dumb mistakes
         * containerCache is no valid fqdn part. Only lowercase letters, numbers and dashes are allowed.
   2.3.0 More Storage
