@@ -1,7 +1,7 @@
 apiVersion: v2
 name: foundry-vtt
 type: application
-version: 2.3.1
+version: 2.3.2
 description: |-
   A chart for deploying Foundry Virtual Tabletop (VTT) on k8s.
   

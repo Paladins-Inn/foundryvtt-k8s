@@ -80,18 +80,19 @@
 
 @enduml
 ----
-<1> At system startup the SCS subscribe to the user management topics on the message broker.
-<2> The user accesses the other-scs with a HTTP request.
-<3> The process gets handled by the ingress controller which forwards the request to the service.
-<4> The service load "balances" the request to one of the pods (there is only one).
-<5> The handling is done in parallel of serving the request. +
-_5a:_ The pod sends the login event to the broker. +
-_5b:_ The broker load balances the request to one of the broker pods. +
-_5c:_ the event is sent to all subscribers of the topic.
-<6> The pod send the content with a transclude to kp-users to the user (via ingress).
-<7> The user gets the content with the transclude.
-<8> The user requests the transclude from the kp-users SCS.
-<9> The request is handled by the ingress controller which forwards the request to the service.
-<10> The service load balances the request to one of the pods.
-<11> The pod serves the transcluded content.
-<12> The ingress controller returns the transcluded content to the user.
+[horizontal]
+1:: At system startup the SCS subscribe to the user management topics on the message broker.
+2:: The user accesses the other-scs with a HTTP request.
+3:: The process gets handled by the ingress controller which forwards the request to the service.
+4:: The service load "balances" the request to one of the pods (there is only one).
+5:: The handling is done in parallel of serving the request. +
+_5a_:: The pod sends the login event to the broker. +
+_5b_:: The broker load balances the request to one of the broker pods. +
+_5c_:: the event is sent to all subscribers of the topic.
+6:: The pod send the content with a transclude to kp-users to the user (via ingress).
+7:: The user gets the content with the transclude.
+8:: The user requests the transclude from the kp-users SCS.
+9:: The request is handled by the ingress controller which forwards the request to the service.
+10:: The service load balances the request to one of the pods.
+11:: The pod serves the transcluded content.
+12:: The ingress controller returns the transcluded content to the user.

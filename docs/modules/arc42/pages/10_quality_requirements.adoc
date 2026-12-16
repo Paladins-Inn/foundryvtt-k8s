@@ -95,7 +95,7 @@ Other translations **should** be easily addable.
 |Torg Eternity is played around the world. So the systems have to work 24/7. There is no maintenance window available where no users would be affected.
 
 |[[RE02,12 Factor (RE02)]] **RE02**
-|Following the guidelines of 'The Twelve-Factor App' {12factor} support the maintainability and resilience of the system.
+|Following the guidelines of 'The Twelve-Factor App' support the maintainability and resilience of the system.
 
 |[[MT01,Small Team (MT01)]] **MT01**
 |Maintaining the software and the data must be possible for a small team (basically the full army of myself, me, and I).

@@ -22,8 +22,8 @@
 include::partial$config.adoc[]
 
 == Context
-The {gloss_scs} produces HTML for the web application.
-The HTML is needed for the controlled pages and for the {gloss_transclude}s.
+The self-contained system produces HTML for the web application.
+The HTML is needed for the controlled pages and for the transcludes.
 
 
 == Decision
@@ -56,7 +56,7 @@ But more importantly: I want to get used to it, since it is used at my place of 
 | Easy to use and understand.
 
 | [[adr002-dd005,DD005]]DD005
-| Fulfilling xref:kes:ROOT:concepts/jsr-223.adoc[] is not a requirement.
+| Fulfilling JSR 223 is not a requirement.
 
 |===
 

@@ -29,7 +29,7 @@ include::partial$config.adoc[]
 
 
 == Context
-{scs} are created to be as independent as possible.
+Self-contained systems are created to be as independent as possible.
 But not to implement certain functions again and again some methods should be implemented only once {mt01}.
 
 
@@ -38,7 +38,7 @@ kp-users are shared libraries for other projects.
 
 
 == Consequences
-. The shared libraries break the concepts of {scs}.
+. The shared libraries break the concepts of self-contained systems.
 . The SCS may be more dependable on shared code.
 . The SCS are fully seperated via data synchronization.
 
