@@ -1,4 +1,4 @@
-world: &world "default"
+world: "default"
 theme: "dark"
 language: "de.lang-de"
 hostname: "changeme"
@@ -22,9 +22,7 @@ externalSecrets:
     kind: ClusterSecretStore
     name: "changeme"
     
-env:
-  - name: "FOUNDRY_WORLD"
-    value: *world
+env: []
 envFrom: []
 
 storage:

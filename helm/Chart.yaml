@@ -1,12 +1,14 @@
 apiVersion: v2
 name: foundry-vtt
 type: application
-version: 2.3.2
+version: 2.4.0
 description: |-
   A chart for deploying Foundry Virtual Tabletop (VTT) on k8s.
   
   CHANGELOG
   =========
+  2.4.0 Fixing Connection Issues
+        * Giving the correct customer facing hostname and port.
   2.3.2 Fixing r/o filesystem for container_cache
         * The container cache needs to be moutned r/w
   2.3.1 Fixing dumb mistakes
